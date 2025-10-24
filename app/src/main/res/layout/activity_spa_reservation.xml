@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="10dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reserve a Service"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="10dp" />
+
+    <!-- Service Category Selection -->
+    <Spinner
+        android:id="@+id/spinnerServiceCategory"
+        android:layout_width="match_parent"
+        android:layout_height="56dp" />  <!-- Fixed height to ensure touch target size -->
+
+
+    <!-- Date Selection -->
+    <EditText
+        android:id="@+id/etSpaDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Date"
+        android:focusable="false"
+        android:drawableEnd="@drawable/calender" /> <!-- Ensure the icon exists in drawable -->
+
+    <!-- Search Button -->
+    <Button
+        android:id="@+id/btnSearchSpa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Date"
+        android:backgroundTint="#5A0668"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Service List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSpa"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+    android:layout_weight="1"
+    android:padding="10dp" />
+</LinearLayout>

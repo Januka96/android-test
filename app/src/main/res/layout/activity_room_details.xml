@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Room Image -->
+        <ImageView
+            android:id="@+id/roomImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/oceanview1" />
+
+        <!-- Room Name -->
+        <TextView
+            android:id="@+id/roomName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ocean View Suite"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingTop="10dp" />
+
+        <!-- Room Type -->
+        <TextView
+            android:id="@+id/roomType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Type: Suite"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingTop="5dp" />
+
+        <!-- Room Price -->
+        <TextView
+            android:id="@+id/roomPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price: $250 per night"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:paddingTop="5dp" />
+
+        <!-- Room Description -->
+        <TextView
+            android:id="@+id/roomDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A luxurious suite with stunning ocean views..."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingTop="10dp" />
+
+        <!-- Room Amenities -->
+        <TextView
+            android:id="@+id/roomAmenities"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amenities: WiFi, Pool, Spa"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:paddingTop="5dp" />
+
+        <!-- Book Now Button -->
+        <Button
+            android:id="@+id/bookNowButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Now"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#5A0668"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
